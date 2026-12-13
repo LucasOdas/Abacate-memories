@@ -9,7 +9,7 @@ export const CHAPTERS = [
 export const MEMORIES = [
   {
     id: 1,
-    photo: '/photos/abacate-02.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-02.jpg`,
     chapter: 'origem',
     chapterLabel: 'Capítulo 1 · A Pré-História',
     dateTag: 'Era Azeitona',
@@ -25,7 +25,7 @@ export const MEMORIES = [
   },
   {
     id: 2,
-    photo: '/photos/abacate-03.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-03.jpg`,
     chapter: 'origem',
     chapterLabel: 'Capítulo 1 · A Metamorfose',
     dateTag: 'Na Garagem · CNN4B19',
@@ -41,7 +41,7 @@ export const MEMORIES = [
   },
   {
     id: 3,
-    photo: '/photos/abacate-01.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-01.jpg`,
     chapter: 'estetica',
     chapterLabel: 'Capítulo 2 · EsteticarPRO',
     dateTag: 'Estúdio de Estética',
@@ -57,7 +57,7 @@ export const MEMORIES = [
   },
   {
     id: 4,
-    photo: '/photos/abacate-04.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-04.jpg`,
     chapter: 'estetica',
     chapterLabel: 'Capítulo 2 · EsteticarPRO',
     dateTag: 'Ângulo Traseiro',
@@ -73,7 +73,7 @@ export const MEMORIES = [
   },
   {
     id: 5,
-    photo: '/photos/abacate-16.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-16.jpg`,
     chapter: 'estetica',
     chapterLabel: 'Capítulo 2 · Cockpit Novo',
     dateTag: 'Cheirinho de Carro Novo',
@@ -89,7 +89,7 @@ export const MEMORIES = [
   },
   {
     id: 6,
-    photo: '/photos/abacate-08.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-08.jpg`,
     chapter: 'cockpit',
     chapterLabel: 'Capítulo 3 · Madrugadas',
     dateTag: 'POV Noturno',
@@ -105,7 +105,7 @@ export const MEMORIES = [
   },
   {
     id: 7,
-    photo: '/photos/abacate-10.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-10.jpg`,
     chapter: 'cockpit',
     chapterLabel: 'Capítulo 3 · Som & Comando',
     dateTag: 'Modo BT Ativado',
@@ -121,7 +121,7 @@ export const MEMORIES = [
   },
   {
     id: 8,
-    photo: '/photos/abacate-09.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-09.jpg`,
     chapter: 'cockpit',
     chapterLabel: 'Capítulo 3 · Trio Elétrico',
     dateTag: 'Porta-Malas Aberto',
@@ -137,7 +137,7 @@ export const MEMORIES = [
   },
   {
     id: 9,
-    photo: '/photos/abacate-13.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-13.jpg`,
     chapter: 'cockpit',
     chapterLabel: 'Capítulo 3 · Estacionado',
     dateTag: 'Casa Nº 70',
@@ -153,7 +153,7 @@ export const MEMORIES = [
   },
   {
     id: 10,
-    photo: '/photos/abacate-22.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-22.jpg`,
     chapter: 'cockpit',
     chapterLabel: 'Capítulo 3 · Raio-X Interno',
     dateTag: 'Tudo em Ordem',
@@ -169,7 +169,7 @@ export const MEMORIES = [
   },
   {
     id: 11,
-    photo: '/photos/abacate-11.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-11.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Clássico de 2023',
     dateTag: '04/06/2023 · Jaraguá, SP',
@@ -185,7 +185,7 @@ export const MEMORIES = [
   },
   {
     id: 12,
-    photo: '/photos/abacate-12.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-12.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Replay Lendário',
     dateTag: 'Arquivo PNG Original',
@@ -201,7 +201,7 @@ export const MEMORIES = [
   },
   {
     id: 13,
-    photo: '/photos/abacate-18.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-18.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Os Guardiões',
     dateTag: 'Sombra da Árvore',
@@ -217,7 +217,7 @@ export const MEMORIES = [
   },
   {
     id: 14,
-    photo: '/photos/abacate-19.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-19.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Os Guardiões',
     dateTag: 'Inspeção de Campo',
@@ -233,7 +233,7 @@ export const MEMORIES = [
   },
   {
     id: 15,
-    photo: '/photos/abacate-20.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-20.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Os Guardiões',
     dateTag: 'Modo HDR Turbinado',
@@ -249,7 +249,7 @@ export const MEMORIES = [
   },
   {
     id: 16,
-    photo: '/photos/abacate-15.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-15.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Quintal',
     dateTag: 'Perfil Completo',
@@ -265,7 +265,7 @@ export const MEMORIES = [
   },
   {
     id: 17,
-    photo: '/photos/abacate-14.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-14.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 4 · Batalha Real',
     dateTag: 'Poeira de Guerra',
@@ -281,7 +281,7 @@ export const MEMORIES = [
   },
   {
     id: 18,
-    photo: '/photos/abacate-06.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-06.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 5 · Estrela do Bairro',
     dateTag: 'Ângulo Baixo Épico',
@@ -297,7 +297,7 @@ export const MEMORIES = [
   },
   {
     id: 19,
-    photo: '/photos/abacate-05.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-05.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 5 · Estrela do Bairro',
     dateTag: 'Golden Hour',
@@ -313,7 +313,7 @@ export const MEMORIES = [
   },
   {
     id: 20,
-    photo: '/photos/abacate-07.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-07.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 5 · Estrela do Bairro',
     dateTag: 'Esquina do Real',
@@ -329,7 +329,7 @@ export const MEMORIES = [
   },
   {
     id: 21,
-    photo: '/photos/abacate-17.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-17.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 5 · Estrela do Bairro',
     dateTag: 'Ladeira Movimentada',
@@ -345,7 +345,7 @@ export const MEMORIES = [
   },
   {
     id: 22,
-    photo: '/photos/abacate-21.jpg',
+    photo: `${import.meta.env.BASE_URL}photos/abacate-21.jpg`,
     chapter: 'roles',
     chapterLabel: 'Capítulo 5 · Passagem de Bastão',
     dateTag: 'Último Rolê Antes de Você',

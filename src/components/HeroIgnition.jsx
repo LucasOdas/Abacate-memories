@@ -50,7 +50,7 @@ export function HeroIgnition({ engineStarted, muted, onToggleMute, onStartEngine
           {/* Preview Banner Photo with dark overlay */}
           <div className="relative mb-6 overflow-hidden rounded-2xl border border-[#4A7729]/40">
             <img
-              src="/photos/abacate-01.jpg"
+              src={`${import.meta.env.BASE_URL}photos/abacate-01.jpg`}
               alt="Fiat Palio Verde Abacate na EsteticarPRO"
               className="h-52 w-full object-cover object-center sm:h-64"
             />
